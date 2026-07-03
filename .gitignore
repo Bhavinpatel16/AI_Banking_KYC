@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Database (don't commit customer data / demo DB)
+database/kyc.db
+
+# Uploaded files (don't commit real/demo images)
+uploads/documents/*
+uploads/selfies/*
+!uploads/documents/.gitkeep
+!uploads/selfies/.gitkeep
+
+# Generated reports
+reports/*.pdf
+
+# Model weights cache
+models/face_model/*
+!models/face_model/.gitkeep
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
