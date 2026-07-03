@@ -118,14 +118,6 @@ streamlit run app.py
 
 ---
 
-##  Screenshots
-
-*(Add screenshots of your Dashboard, Registration, and Face Verification
-pages here once you've run the app locally — this makes your GitHub repo
-and resume link much more compelling!)*
-
----
-
 ##  Skills Demonstrated
 
 Python · Streamlit · TensorFlow · OpenCV · Deep Learning · Computer Vision ·
